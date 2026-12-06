@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilan sportif offert | GRANA SPORT PREMIUM</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #080b09;
+      color: white;
+      padding: 30px 16px;
+    }
+    .container {
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 30px;
+      background: #121915;
+      border: 1px solid #26372d;
+      border-radius: 18px;
+    }
+    h1 { color: #00ff88; text-align: center; }
+    .intro { text-align: center; line-height: 1.6; color: #ddd; }
+    label { display: block; margin: 18px 0 7px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 13px;
+      border-radius: 8px;
+      border: 1px solid #405247;
+      background: #080b09;
+      color: white;
+      font-size: 16px;
+    }
+    button {
+      width: 100%;
+      margin-top: 24px;
+      padding: 15px;
+      border: 0;
+      border-radius: 8px;
+      background: #00ff88;
+      color: #07130c;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .small { color: #aaa; font-size: 12px; line-height: 1.5; }
+    a { color: #00ff88; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>GRANA SPORT PREMIUM</h1>
+    <p class="intro">
+      Profite de ton <strong>bilan sportif offert</strong>.<br>
+      Présente-nous ton objectif et nous te recontacterons
+      pour échanger sur ton accompagnement.
+    </p>
+
+    <form action="https://formsubmit.co/a.ngamukol.granasp@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Nouvelle demande de bilan sportif offert">
+
+      <label for="nom">Nom et prénom</label>
+      <input id="nom" name="Nom et prénom" type="text" required>
+
+      <label for="email">Adresse e-mail</label>
+      <input id="email" name="Email" type="email" required>
+
+      <label for="telephone">Téléphone</label>
+      <input id="telephone" name="Téléphone" type="tel" required>
+
+      <label for="objectif">Quel est ton objectif ?</label>
+      <select id="objectif" name="Objectif" required>
+        <option value="">Choisis ton objectif</option>
+        <option>Perte de poids</option>
+        <option>Prise de masse musculaire</option>
+        <option>Remise en forme</option>
+        <option>Performance sportive</option>
+        <option>Bien-être et santé</option>
+      </select>
+
+      <label for="niveau">Ton niveau actuel</label>
+      <select id="niveau" name="Niveau" required>
+        <option value="">Choisis ton niveau</option>
+        <option>Débutant</option>
+        <option>Intermédiaire</option>
+        <option>Confirmé</option>
+        <option>Sportif de haut niveau</option>
+      </select>
+
+      <label for="disponibilite">Tes disponibilités</label>
+      <input id="disponibilite" name="Disponibilités" type="text"
+        placeholder="Exemple : soir, week-end..." required>
+
+      <label for="message">Un détail à nous communiquer ?</label>
+      <textarea id="message" name="Message" rows="4"
+        placeholder="Parle-nous de ton projet..."></textarea>
+
+      <p class="small">
+        En envoyant ce formulaire, tu acceptes d'être recontacté
+        au sujet de ta demande. Consulte notre politique de confidentialité
+        avant l'envoi.
+      </p>
+
+      <button type="submit">DEMANDER MON BILAN OFFERT</button>
+    </form>
+  </main>
+</body>
+</html>
